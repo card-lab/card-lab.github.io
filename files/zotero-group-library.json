@@ -1,5 +1,67 @@
 [
   {
+    "key": "4S4ZT35J",
+    "version": 1915,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/4S4ZT35J",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/4S4ZT35J",
+        "type": "text/html"
+      },
+      "up": {
+        "href": "https://api.zotero.org/groups/5985739/items/LM8RETI6",
+        "type": "application/json"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      }
+    },
+    "data": {
+      "key": "4S4ZT35J",
+      "version": 1915,
+      "parentItem": "LM8RETI6",
+      "itemType": "attachment",
+      "linkMode": "imported_url",
+      "title": "ScienceDirect Snapshot",
+      "accessDate": "2026-12-15T22:06:50Z",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0261306912006772",
+      "note": "",
+      "contentType": "text/html",
+      "charset": "utf-8",
+      "filename": "S0261306912006772.html",
+      "md5": "ac543b786a4f350b3ceda709c973bd6f",
+      "mtime": 1797372410309,
+      "tags": [],
+      "relations": {},
+      "dateAdded": "2026-12-15T22:06:50Z",
+      "dateModified": "2026-12-15T22:06:50Z"
+    }
+  },
+  {
     "key": "X5EIIH4M",
     "version": 1912,
     "library": {
