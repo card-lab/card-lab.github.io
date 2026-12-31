@@ -1,5 +1,975 @@
 [
   {
+    "key": "HKXY5KLM",
+    "version": 2026,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/HKXY5KLM",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/HKXY5KLM",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Hammer",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "HKXY5KLM",
+      "version": 2026,
+      "itemType": "podcast",
+      "title": "How does slowly stretching metal relate to energy efficiency?",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Will",
+          "lastName": "Hammer"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Dinc",
+          "lastName": "Erdeniz"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/9QWK-4F71",
+      "citationKey": "erdenizdincHowDoesSlowly",
+      "url": "https://scholar.uc.edu/show/tm70mw98n",
+      "accessDate": "2026-12-29T17:51:50Z",
+      "shortTitle": "Slowly Stretching Metal",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-29T17:51:50Z",
+      "dateModified": "2026-12-29T18:00:08Z"
+    }
+  },
+  {
+    "key": "FFLV9D7I",
+    "version": 2025,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/FFLV9D7I",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/FFLV9D7I",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Tran",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "FFLV9D7I",
+      "version": 2025,
+      "itemType": "podcast",
+      "title": "Research and Time are Like Oil and Water: Hard to Mix and Hard to Separate",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Jenna L.",
+          "lastName": "Tran"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Elif B.",
+          "lastName": "Dursun"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Hanxun",
+          "lastName": "Jin"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/FCSZ-N492",
+      "citationKey": "dursunelifb.ResearchTimeAre",
+      "url": "https://scholar.uc.edu/show/x920fz75v",
+      "accessDate": "2026-12-29T17:46:47Z",
+      "shortTitle": "Research and Time are Like Oil and Water",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-29T17:46:47Z",
+      "dateModified": "2026-12-29T17:59:58Z"
+    }
+  },
+  {
+    "key": "PI8AHHCQ",
+    "version": 2022,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/PI8AHHCQ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/PI8AHHCQ",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Flanders",
+      "parsedDate": "2024",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "PI8AHHCQ",
+      "version": 2022,
+      "itemType": "podcast",
+      "title": "The Slippery Wall of Scaling Electrochemical Conversions from the Lab to Industry",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Margaret",
+          "lastName": "Flanders"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Jingjie",
+          "lastName": "Wu"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2024",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/61F9-YN17",
+      "citationKey": "flandersmargaretSlipperyWallScaling",
+      "url": "https://scholar.uc.edu/show/8623j063b",
+      "accessDate": "2026-12-29T17:40:49Z",
+      "shortTitle": "The Slippery Wall",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-29T17:40:49Z",
+      "dateModified": "2026-12-29T17:54:06Z"
+    }
+  },
+  {
+    "key": "QNMI44DR",
+    "version": 2008,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/QNMI44DR",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/QNMI44DR",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Carson",
+      "parsedDate": "2024",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "QNMI44DR",
+      "version": 2008,
+      "itemType": "podcast",
+      "title": "A Sandwich Under The Microscope - Alternate Version",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Gabriel",
+          "lastName": "Carson"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Sarah J.",
+          "lastName": "Watzman"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp4",
+      "date": "2024",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/QRJ7-EH90",
+      "citationKey": "watzmansarahSandwichMicroscope",
+      "url": "https://scholar.uc.edu/show/h702q803c",
+      "accessDate": "2026-12-29T17:49:01Z",
+      "shortTitle": "",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-29T17:49:01Z",
+      "dateModified": "2026-12-29T17:52:05Z"
+    }
+  },
+  {
+    "key": "CLRUYS4T",
+    "version": 1976,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/CLRUYS4T",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/CLRUYS4T",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Hite",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "CLRUYS4T",
+      "version": 1976,
+      "itemType": "podcast",
+      "title": "Failure and Mental Health in Research",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Zachary",
+          "lastName": "Hite"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Tomasso",
+          "lastName": "Giovannelli"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/GJHK-GV70",
+      "citationKey": "giovannellitommasoMultiobjectiveOptimizationNavigating",
+      "url": "https://scholar.uc.edu/show/nc580p472",
+      "accessDate": "2026-12-29T17:43:37Z",
+      "shortTitle": "Multi-objective optimization",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-29T17:43:37Z",
+      "dateModified": "2026-12-29T17:45:58Z"
+    }
+  },
+  {
+    "key": "8ZWZDR9Z",
+    "version": 1947,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/8ZWZDR9Z",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/8ZWZDR9Z",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Whiters",
+      "parsedDate": "2024",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "8ZWZDR9Z",
+      "version": 1947,
+      "itemType": "podcast",
+      "title": "Do Not Fear Failure",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Kennedy D.",
+          "lastName": "Whiters"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Annette R.",
+          "lastName": "Rowe"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "name": "Eric J. Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2024",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/D9KF-7Y79",
+      "citationKey": "whiterskennedyNotFearFailure",
+      "url": "https://scholar.uc.edu/show/1z40kv57m",
+      "accessDate": "2026-07-24T21:49:35Z",
+      "shortTitle": "",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-07-24T21:49:35Z",
+      "dateModified": "2026-12-29T17:30:09Z"
+    }
+  },
+  {
+    "key": "PHK6IEAE",
+    "version": 1946,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/PHK6IEAE",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/PHK6IEAE",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Earle",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "PHK6IEAE",
+      "version": 1946,
+      "itemType": "podcast",
+      "title": "Science Shouldn't Be A Luxury",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Jarin O.",
+          "lastName": "Earle"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Benjamin M.",
+          "lastName": "Yavitt"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/9JKZ-2M42",
+      "citationKey": "earlejarinScienceShouldntBe",
+      "url": "https://scholar.uc.edu/show/q524jq55h",
+      "accessDate": "2026-07-24T21:51:01Z",
+      "shortTitle": "",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-07-24T21:51:01Z",
+      "dateModified": "2026-12-29T17:30:06Z"
+    }
+  },
+  {
+    "key": "5U389FBP",
+    "version": 1945,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/5U389FBP",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/5U389FBP",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Fulks",
+      "parsedDate": "2024",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "5U389FBP",
+      "version": 1945,
+      "itemType": "podcast",
+      "title": "Not Designed for This",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Denis",
+          "lastName": "Fulks"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Kishan",
+          "lastName": "Bellur"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2024",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/0QQG-C577",
+      "citationKey": "fulksdenisNotDesignedThis",
+      "url": "https://scholar.uc.edu/show/xs55md611",
+      "accessDate": "2026-12-29T17:26:03Z",
+      "shortTitle": "",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-29T17:26:03Z",
+      "dateModified": "2026-12-29T17:30:00Z"
+    }
+  },
+  {
+    "key": "W8CWXTA7",
+    "version": 1944,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/W8CWXTA7",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/W8CWXTA7",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Barham",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "W8CWXTA7",
+      "version": 1944,
+      "itemType": "podcast",
+      "title": "The Silent Technology Securing American Electrification",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Jett",
+          "lastName": "Barham"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Matthew A.",
+          "lastName": "Steiner"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "Rare earth elements. They are a hot topic in the news... but why? What technologies are they used in? Jett Barham, a materials engineering major at University of Kentucky, describes his summer doing research at University of Cincinnati and how new magnet research could shape the global energy landscape.",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/nx1k-rf52",
+      "citationKey": "zotero-item-10592",
+      "url": "https://scholar.uc.edu/show/4j03d1369",
+      "accessDate": "",
+      "shortTitle": "",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-08-15T16:27:01Z",
+      "dateModified": "2026-12-29T17:29:56Z"
+    }
+  },
+  {
+    "key": "AH3FAWRS",
+    "version": 1943,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/AH3FAWRS",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/AH3FAWRS",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Barham",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "AH3FAWRS",
+      "version": 1943,
+      "itemType": "podcast",
+      "title": "The Silent Technology Securing American Electrification - Alternate Version",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Jett",
+          "lastName": "Barham"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Matthew A.",
+          "lastName": "Steiner"
+        },
+        {
+          "creatorType": "producer",
+          "name": "Corrie M. Mayer"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "Can magnets repel hurricanes? Well, no... but maybe new magnet technology could play a role in helping prevent future hurricanes. Jett Barham, a 4th year materials engineering undergraduate at the University of Kentucky explores motivations behind research into rare-earth free magnets while sharing his experience as a part of the 2026 REALIZE program at UC.",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp4",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/mfpw-qe73",
+      "citationKey": "barhamSilentTechnologySecuring2026",
+      "url": "https://scholar.uc.edu/show/rb68xd82s",
+      "accessDate": "",
+      "shortTitle": "",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-08-15T17:55:33Z",
+      "dateModified": "2026-12-29T17:29:48Z"
+    }
+  },
+  {
+    "key": "32ATFJJJ",
+    "version": 1934,
+    "library": {
+      "type": "group",
+      "id": 5985739,
+      "name": "UC CARD LAB",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/uc_card_lab",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/5985739/items/32ATFJJJ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/uc_card_lab/items/32ATFJJJ",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 591537,
+        "username": "paytone",
+        "name": "Eric Payton",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/paytone",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Collins",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "data": {
+      "key": "32ATFJJJ",
+      "version": 1934,
+      "itemType": "podcast",
+      "title": "Bubbles and Biases: Demystifying Research and Sustainability",
+      "creators": [
+        {
+          "creatorType": "podcaster",
+          "firstName": "Trevon L.",
+          "lastName": "Collins"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Ayaaz",
+          "lastName": "Yasin"
+        },
+        {
+          "creatorType": "contributor",
+          "firstName": "Kishan",
+          "lastName": "Bellur"
+        },
+        {
+          "creatorType": "executiveProducer",
+          "firstName": "Eric J.",
+          "lastName": "Payton"
+        }
+      ],
+      "abstractNote": "Through my college journey, the terms “research” and “zero-emissions” have become central to my academic identity. Not just because they reflect both my lab experience and keen interest in sustainable tech, but because they evoke a personal question that many high school seniors and college underclassmen grapple with: what does it mean to be a scientist? I’m Trevon Collins, a mechanical engineering student at Tennessee Technological University. In this podcast episode, I’ll share the answers I’ve found through investigating age-old secrets of phase change and their implications for the green transition.",
+      "seriesTitle": "Realize REU",
+      "episodeNumber": "",
+      "audioFileType": "mp3",
+      "date": "2026",
+      "publisher": "University of Cincinnati",
+      "place": "Cincinnati, OH, USA",
+      "runningTime": "",
+      "DOI": "10.7945/Y6M5-2F09",
+      "citationKey": "collinstrevonBubblesBiasesDemystifying",
+      "url": "https://scholar.uc.edu/show/n583xw82r",
+      "accessDate": "2026-07-24T18:41:16Z",
+      "shortTitle": "Bubbles and Biases",
+      "language": "",
+      "rights": "",
+      "extra": "",
+      "tags": [],
+      "collections": [
+        "AXRFTF8T"
+      ],
+      "relations": {},
+      "dateAdded": "2026-07-24T18:41:16Z",
+      "dateModified": "2026-12-29T17:28:23Z"
+    }
+  },
+  {
     "key": "4S4ZT35J",
     "version": 1915,
     "library": {
@@ -3447,436 +4417,6 @@
       "relations": {},
       "dateAdded": "2026-09-12T20:07:18Z",
       "dateModified": "2026-09-12T20:07:18Z"
-    }
-  },
-  {
-    "key": "W8CWXTA7",
-    "version": 1837,
-    "library": {
-      "type": "group",
-      "id": 5985739,
-      "name": "UC CARD LAB",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/uc_card_lab",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/5985739/items/W8CWXTA7",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/uc_card_lab/items/W8CWXTA7",
-        "type": "text/html"
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 591537,
-        "username": "paytone",
-        "name": "Eric Payton",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/paytone",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Jett Barham",
-      "parsedDate": "2026",
-      "numChildren": 0
-    },
-    "data": {
-      "key": "W8CWXTA7",
-      "version": 1837,
-      "itemType": "podcast",
-      "title": "The Silent Technology Securing American Electrification",
-      "creators": [
-        {
-          "creatorType": "podcaster",
-          "name": "Jett Barham"
-        },
-        {
-          "creatorType": "contributor",
-          "name": "Matthew A. Steiner"
-        },
-        {
-          "creatorType": "executiveProducer",
-          "name": "Eric J. Payton"
-        }
-      ],
-      "abstractNote": "Rare earth elements. They are a hot topic in the news... but why? What technologies are they used in? Jett Barham, a materials engineering major at University of Kentucky, describes his summer doing research at University of Cincinnati and how new magnet research could shape the global energy landscape.",
-      "seriesTitle": "",
-      "episodeNumber": "",
-      "audioFileType": "",
-      "date": "2026",
-      "publisher": "University of Cincinnati",
-      "place": "Cincinnati, OH, USA",
-      "runningTime": "",
-      "DOI": "10.7945/nx1k-rf52",
-      "citationKey": "zotero-item-10592",
-      "url": "https://scholar.uc.edu/show/4j03d1369",
-      "accessDate": "",
-      "shortTitle": "",
-      "language": "",
-      "rights": "",
-      "extra": "",
-      "tags": [],
-      "collections": [
-        "AXRFTF8T"
-      ],
-      "relations": {},
-      "dateAdded": "2026-08-15T16:27:01Z",
-      "dateModified": "2026-08-15T17:58:00Z"
-    }
-  },
-  {
-    "key": "AH3FAWRS",
-    "version": 1836,
-    "library": {
-      "type": "group",
-      "id": 5985739,
-      "name": "UC CARD LAB",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/uc_card_lab",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/5985739/items/AH3FAWRS",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/uc_card_lab/items/AH3FAWRS",
-        "type": "text/html"
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 591537,
-        "username": "paytone",
-        "name": "Eric Payton",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/paytone",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Jett Barham",
-      "parsedDate": "2026",
-      "numChildren": 0
-    },
-    "data": {
-      "key": "AH3FAWRS",
-      "version": 1836,
-      "itemType": "podcast",
-      "title": "The Silent Technology Securing American Electrification - Alternate Version",
-      "creators": [
-        {
-          "creatorType": "podcaster",
-          "name": "Jett Barham"
-        },
-        {
-          "creatorType": "contributor",
-          "firstName": "Matthew A.",
-          "lastName": "Steiner"
-        },
-        {
-          "creatorType": "producer",
-          "name": "Corrie M. Mayer"
-        },
-        {
-          "creatorType": "executiveProducer",
-          "firstName": "Eric J.",
-          "lastName": "Payton"
-        }
-      ],
-      "abstractNote": "Can magnets repel hurricanes? Well, no... but maybe new magnet technology could play a role in helping prevent future hurricanes. Jett Barham, a 4th year materials engineering undergraduate at the University of Kentucky explores motivations behind research into rare-earth free magnets while sharing his experience as a part of the 2026 REALIZE program at UC.",
-      "seriesTitle": "",
-      "episodeNumber": "",
-      "audioFileType": "",
-      "date": "2026",
-      "publisher": "University of Cincinnati",
-      "place": "Cincinnati, OH, USA",
-      "runningTime": "",
-      "DOI": "10.7945/mfpw-qe73",
-      "citationKey": "barhamSilentTechnologySecuring2026",
-      "url": "https://scholar.uc.edu/show/rb68xd82s",
-      "accessDate": "",
-      "shortTitle": "",
-      "language": "",
-      "rights": "",
-      "extra": "",
-      "tags": [],
-      "collections": [
-        "AXRFTF8T"
-      ],
-      "relations": {},
-      "dateAdded": "2026-08-15T17:55:33Z",
-      "dateModified": "2026-08-15T17:57:26Z"
-    }
-  },
-  {
-    "key": "PHK6IEAE",
-    "version": 1826,
-    "library": {
-      "type": "group",
-      "id": 5985739,
-      "name": "UC CARD LAB",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/uc_card_lab",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/5985739/items/PHK6IEAE",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/uc_card_lab/items/PHK6IEAE",
-        "type": "text/html"
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 591537,
-        "username": "paytone",
-        "name": "Eric Payton",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/paytone",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Jarin O. Earle",
-      "parsedDate": "2026",
-      "numChildren": 0
-    },
-    "data": {
-      "key": "PHK6IEAE",
-      "version": 1826,
-      "itemType": "podcast",
-      "title": "Science Shouldn't Be A Luxury",
-      "creators": [
-        {
-          "creatorType": "podcaster",
-          "name": "Jarin O. Earle"
-        },
-        {
-          "creatorType": "contributor",
-          "name": "Benjamin M. Yavitt"
-        },
-        {
-          "creatorType": "executiveProducer",
-          "name": "Eric J. Payton"
-        }
-      ],
-      "abstractNote": "",
-      "seriesTitle": "",
-      "episodeNumber": "",
-      "audioFileType": "",
-      "date": "2026",
-      "publisher": "University of Cincinnati",
-      "place": "Cincinnati, OH, USA",
-      "runningTime": "",
-      "DOI": "10.7945/9JKZ-2M42",
-      "citationKey": "earlejarinScienceShouldntBe",
-      "url": "https://scholar.uc.edu/show/q524jq55h",
-      "accessDate": "2026-07-24T21:51:01Z",
-      "shortTitle": "",
-      "language": "",
-      "rights": "",
-      "extra": "",
-      "tags": [],
-      "collections": [
-        "AXRFTF8T"
-      ],
-      "relations": {},
-      "dateAdded": "2026-07-24T21:51:01Z",
-      "dateModified": "2026-08-15T16:35:43Z"
-    }
-  },
-  {
-    "key": "8ZWZDR9Z",
-    "version": 1824,
-    "library": {
-      "type": "group",
-      "id": 5985739,
-      "name": "UC CARD LAB",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/uc_card_lab",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/5985739/items/8ZWZDR9Z",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/uc_card_lab/items/8ZWZDR9Z",
-        "type": "text/html"
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 591537,
-        "username": "paytone",
-        "name": "Eric Payton",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/paytone",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Kennedy D. Whiters",
-      "parsedDate": "2024",
-      "numChildren": 0
-    },
-    "data": {
-      "key": "8ZWZDR9Z",
-      "version": 1824,
-      "itemType": "podcast",
-      "title": "Do Not Fear Failure",
-      "creators": [
-        {
-          "creatorType": "podcaster",
-          "name": "Kennedy D. Whiters"
-        },
-        {
-          "creatorType": "contributor",
-          "name": "Annette R. Rowe"
-        },
-        {
-          "creatorType": "executiveProducer",
-          "name": "Eric J. Payton"
-        }
-      ],
-      "abstractNote": "",
-      "seriesTitle": "",
-      "episodeNumber": "",
-      "audioFileType": "",
-      "date": "2024",
-      "publisher": "University of Cincinnati",
-      "place": "Cincinnati, OH, USA",
-      "runningTime": "",
-      "DOI": "10.7945/D9KF-7Y79",
-      "citationKey": "whiterskennedyNotFearFailure",
-      "url": "https://scholar.uc.edu/show/1z40kv57m",
-      "accessDate": "2026-07-24T21:49:35Z",
-      "shortTitle": "",
-      "language": "",
-      "rights": "",
-      "extra": "",
-      "tags": [],
-      "collections": [
-        "AXRFTF8T"
-      ],
-      "relations": {},
-      "dateAdded": "2026-07-24T21:49:35Z",
-      "dateModified": "2026-08-15T16:35:16Z"
-    }
-  },
-  {
-    "key": "32ATFJJJ",
-    "version": 1823,
-    "library": {
-      "type": "group",
-      "id": 5985739,
-      "name": "UC CARD LAB",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/uc_card_lab",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/5985739/items/32ATFJJJ",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/uc_card_lab/items/32ATFJJJ",
-        "type": "text/html"
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 591537,
-        "username": "paytone",
-        "name": "Eric Payton",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/paytone",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Trevon L. Collins",
-      "parsedDate": "2026",
-      "numChildren": 0
-    },
-    "data": {
-      "key": "32ATFJJJ",
-      "version": 1823,
-      "itemType": "podcast",
-      "title": "Bubbles and Biases: Demystifying Research and Sustainability",
-      "creators": [
-        {
-          "creatorType": "podcaster",
-          "name": "Trevon L. Collins"
-        },
-        {
-          "creatorType": "contributor",
-          "name": "Ayaaz Yasin"
-        },
-        {
-          "creatorType": "contributor",
-          "name": "Kishan Bellur"
-        },
-        {
-          "creatorType": "executiveProducer",
-          "name": "Eric J. Payton"
-        }
-      ],
-      "abstractNote": "Through my college journey, the terms “research” and “zero-emissions” have become central to my academic identity. Not just because they reflect both my lab experience and keen interest in sustainable tech, but because they evoke a personal question that many high school seniors and college underclassmen grapple with: what does it mean to be a scientist? I’m Trevon Collins, a mechanical engineering student at Tennessee Technological University. In this podcast episode, I’ll share the answers I’ve found through investigating age-old secrets of phase change and their implications for the green transition.",
-      "seriesTitle": "Realize REU",
-      "episodeNumber": "",
-      "audioFileType": "mp3",
-      "date": "2026",
-      "publisher": "University of Cincinnati",
-      "place": "Cincinnati, OH, USA",
-      "runningTime": "",
-      "DOI": "10.7945/Y6M5-2F09",
-      "citationKey": "collinstrevonBubblesBiasesDemystifying",
-      "url": "https://scholar.uc.edu/show/n583xw82r",
-      "accessDate": "2026-07-24T18:41:16Z",
-      "shortTitle": "Bubbles and Biases",
-      "language": "",
-      "rights": "",
-      "extra": "",
-      "tags": [],
-      "collections": [
-        "AXRFTF8T"
-      ],
-      "relations": {},
-      "dateAdded": "2026-07-24T18:41:16Z",
-      "dateModified": "2026-08-15T16:34:49Z"
     }
   },
   {

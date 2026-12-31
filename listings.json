@@ -1,15 +1,5 @@
 [
   {
-    "listing": "/capabilities/facilities.html",
-    "items": [
-      "/capabilities/capital-resources/fea.html",
-      "/capabilities/capital-resources/cfd.html",
-      "/capabilities/capital-resources/calphad.html",
-      "/capabilities/capital-resources/rollingmill.html",
-      "/capabilities/capital-resources/arcmelting.html"
-    ]
-  },
-  {
     "listing": "/people/alumni.html",
     "items": [
       "/people/alumni/Elif_Dursun.html",
@@ -30,8 +20,8 @@
       "/people/alumni/Aaron_McMillen.html",
       "/people/alumni/Gwynn_Pitz.html",
       "/people/alumni/Sravya_Josyula.html",
-      "/people/alumni/Josh_Maile.html",
       "/people/alumni/Bill_Voellmecke.html",
+      "/people/alumni/Josh_Maile.html",
       "/people/alumni/Ben_Honeck.html",
       "/people/alumni/Phillisity_Neal.html",
       "/people/alumni/Tobi_Oriola.html",
@@ -42,6 +32,16 @@
       "/people/alumni/Anh_Nguyen.html",
       "/people/alumni/Jesus_Acosta.html",
       "/people/alumni/Mikki_Keller_(von_Schaumburg).html"
+    ]
+  },
+  {
+    "listing": "/capabilities/facilities.html",
+    "items": [
+      "/capabilities/capital-resources/fea.html",
+      "/capabilities/capital-resources/cfd.html",
+      "/capabilities/capital-resources/calphad.html",
+      "/capabilities/capital-resources/rollingmill.html",
+      "/capabilities/capital-resources/arcmelting.html"
     ]
   },
   {
